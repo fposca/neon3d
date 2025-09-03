@@ -1,0 +1,11 @@
+{
+   "compilerOptions": {
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "target": "ESNext",
+    "moduleResolution": "Bundler",
+    "types": ["vite/client", "react", "react-dom"],
+    "strict": true,
+    "baseUrl": "."
+  }
+}
